@@ -10,7 +10,7 @@ My current build ~~to flex~~ as a reference, as some of the configuration is spe
 | NIC         | Apple Broadcom BCM94360CD (802.11 a/b/g/n/ac, Bluetooth 4.0)                                                                     |
 | PSU         | NZXT C750 80+ Gold 750W                                                                                                          |
 | Storage     | 1x WD Blue 1TB (SATA SSD)<br>1x WD Blue 1TB (SATA HDD)<br>1x Crucial MX300 275GB (SATA SSD)<br>1x Kingston A400 240GB (SATA SSD) |
-| Peripherals | 1x Logitech B910 HD USB Webcam & Microphone<br>1x cheap USB mouse<br>1x cheap USB keyboard                                       |
+| Peripherals | 1x OULLX USB 3.0 KVM Switch<br>1x Logitech B910 HD USB Webcam & Microphone<br>1x cheap USB mouse<br>1x cheap USB keyboard        |
 
 # Important Notes
 
