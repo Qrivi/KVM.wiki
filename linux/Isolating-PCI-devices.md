@@ -21,6 +21,8 @@ The stub driver we'll be using is `vfio-pci` which is included in the Linux kern
 
 > There is 1 exception! Depending on the CPU, processor-based PCI slots might not properly support isolation, in which case the slot itself will appear to be grouped with the devices occupying it (listed as "bridges" in the example output above). This is fine but these **root ports should always stay attached to the host** to function properly.
 
+> If you have multiple identical hardware parts in your build (e.g. the same graphic card twice), they will share the same vendor-device ID which makes this ID unqualified to target a specific part. There's a workaround, but that's also out of scope of this guide.
+
 Add a `modprobe` configuration file for `vfio`, in which we list the device IDs of the hardware we want to make available. You will need `sudo` to create and edit this file. Again, it is mandatory to list all the devices that are in the same group **except the PCI root port**.
 ```shell
 sudo nano /etc/modprobe.d/vfio.conf
