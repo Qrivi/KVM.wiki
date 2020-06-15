@@ -1,7 +1,7 @@
 * [Home](/Qrivi/KVM/wiki/home)
 * [Hardware Configuration](/Qrivi/KVM/wiki/hardware-configuration)
 * [Host OS: Manjaro Linux](/Qrivi/KVM/wiki/host-os:-manjaro-linux)
-  + [Installation and preparation](#installation-and-preparation)
+  + [Installation and preparation](/Qrivi/KVM/wiki/installation-and-preparation)
   + [Enabling IOMMU Support](/Qrivi/KVM/wiki/enabling-iommu-support)
   + [Setting up a network bridge](/Qrivi/KVM/wiki/setting-up-a-network-bridge)
 * [Guest OS: macOS Catalina](/Qrivi/KVM/wiki/guest-os:-macos-catalina)
