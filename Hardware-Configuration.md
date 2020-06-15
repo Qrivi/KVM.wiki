@@ -1,7 +1,7 @@
 
 My current build ~~to flex~~ as a reference, as some of the configuration is specific to my build.
 
-| Hardware    | Brand                                                                                                                            | Purchase date                                 |
+|    | Brand                                                                                                                            | Purchase date                                 |
 |-------------|----------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|
 | MB | Gigabyte GA-Z270-HD3P Intel Z270 LGA 1151 (ATX, Socket H4)                                                                       | Oct 2017                                      |
 | CPU         | Intel Core i7 7700 Kaby Lake (8MB, 3.60/4.20 GHz)                                                                                | Oct 2017                                      |
@@ -10,7 +10,7 @@ My current build ~~to flex~~ as a reference, as some of the configuration is spe
 | NIC         | Apple Broadcom BCM94360CD (802.11 a/b/g/n/ac, Bluetooth 4.0)                                                                     | Oct 2017                                      |
 | PSU         | NZXT C750 80+ Gold 750W                                                                                                          | June 2020                                     |
 | Storage     | 1x WD Blue 1TB (SATA SSD)<br>1x WD Blue 1TB (SATA HDD)<br>1x Crucial MX300 275GB (SATA SSD)<br>1x Kingston A400 240GB (SATA SSD) | June 2020<br>Oct 2017<br>Oct 2017<br>Jan 2019 |
-| Peripherals | 1x Logitech B910 HD USB Webcam & Microphone<br>1x cheap USB mouse<br>1x cheap USB keyboard                                       | Oct 2017<br>Oct 2017<br>Oct 2017              |
+| | 1x Logitech B910 HD USB Webcam & Microphone<br>1x cheap USB mouse<br>1x cheap USB keyboard                                       | Oct 2017<br>Oct 2017<br>Oct 2017              |
 
 # Important Notes
 
