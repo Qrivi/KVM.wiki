@@ -3,7 +3,7 @@ My current build ~~to flex~~ as a reference, as some of the configuration is spe
 
 | Hardware    | Brand                                                                                                                            | Purchase date                                 |
 |-------------|----------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|
-| Motherboard | Gigabyte GA-Z270-HD3P Intel Z270 LGA 1151 (ATX, Socket H4)                                                                       | Oct 2017                                      |
+| MB | Gigabyte GA-Z270-HD3P Intel Z270 LGA 1151 (ATX, Socket H4)                                                                       | Oct 2017                                      |
 | CPU         | Intel Core i7 7700 Kaby Lake (8MB, 3.60/4.20 GHz)                                                                                | Oct 2017                                      |
 | RAM         | 4x Crucial 8GB DDR4-2400                                                                                                         | Oct 2017                                      |
 | GPU         | 1x Asus Expedition AMD Radeon RX 570 OC 4GB GDDR5<br>1x Asus ROG Strix Nvidia GeForce RTX 2070 SUPER OC 8GB GDDR6                | Oct 2018<br>June 2020                         |
