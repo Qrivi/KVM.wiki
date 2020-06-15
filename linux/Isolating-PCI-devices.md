@@ -19,9 +19,9 @@ The stub driver we'll be using is `vfio-pci` which is included in the Linux kern
 
 > As an IOMMU group is the smallest set of physical devices that can be passed to a virtual machine, you need to passthrough either none or either all the devices in a certain group. This implies that if a device you want to passthrough to a guest is in the same group as a device you need on the host, you're SOL (there are things you can try, but those are not in scope of this guide).
 
-> There is 1 exception! Depending on the CPU, processor-based PCI slots might not properly support isolation, in which case the slot itself will appear to be grouped with the devices occupying it (listed as "bridges" in the example output above). This is fine but these **root ports should always stay attached to the host** to function properly.
+> There is 1 exception! Depending on the CPU, processor-based PCI slots might not properly support isolation, in which case the slot itself will appear to be grouped with the devices occupying it (listed as "bridges" in the example output above). This is fine but these **root ports should stay attached to the host** to function properly. If not your mileage may vary.
 
-> If you have multiple identical hardware parts in your build (e.g. the same graphic card twice), they will share the same vendor-device ID which makes this ID unqualified to target a specific part. There's a workaround, but that's also out of scope of this guide.
+> If you have multiple identical hardware parts in your build (e.g. the same graphic card twice), they will share the same vendor-device ID which makes this ID unqualified to target a specific part. There's a workaround, but that's also not in scope of this guide.
 
 Add a `modprobe` configuration file for `vfio`, in which we list the device IDs of the hardware we want to make available. You will need `sudo` to create and edit this file. Again, it is mandatory to list all the devices that are in the same group **except the PCI root port**.
 ```shell
