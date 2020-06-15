@@ -14,7 +14,6 @@ IOMMU Group 1:
 	01:00.1 Audio device [0403]: Advanced Micro Devices, Inc. [AMD/ATI] Ellesmere HDMI Audio [Radeon RX 470/480 / 570/580/590] [1002:aaf0]
 IOMMU Group 10:
 	00:1b.4 PCI bridge [0604]: Intel Corporation 200 Series PCH PCI Express Root Port #21 [8086:a2eb] (rev f0)
-
 ```
 The stub driver we'll be using is `vfio-pci` which is included in the Linux kernel. `vfio-pci` targets PCI devices by their vendor-device ID. These IDs are the numbers in between the square brackets after each device's name in the `iommu.sh` output.
 
