@@ -6,3 +6,6 @@
 
 - **[QEMU-KVM Bridged Networking - TurluCode](https://turlucode.com/qemu-kvm-bridged-networking)**
 <br>Guide on how to define a bridged network that can be passed to a KVM.
+
+- **[VFIO Guide 2020 by ech0 - Nixhaven](https://nixhaven.com/index.php?threads/vfio-guide-of-2020-intel-nvidia-with-all-major-distro-support.1/)**
+<br>Great and recent complete guide.
