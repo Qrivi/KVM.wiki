@@ -1,6 +1,6 @@
 This will be the easiest part.
 
-We will be installing QEMU which we'll use for hardware virtualization, `libvirt` to manage our virtualization and VMs, Virtual Machine Manager to get a nice GUI and some firewall packages required by `libvirt`.
+We will be installing QEMU which we'll use for hardware virtualization, `libvirt` to manage our virtualization and VMs, OVMF for a powerful virtual UEFI, Virtual Machine Manager to get a nice GUI and some firewall packages required by `libvirt`.
 ```shell
 sudo pacman -Sy qemu libvirt ovmf virt-manager ebtables iptables dnsmasq
 ```
