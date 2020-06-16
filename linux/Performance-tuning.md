@@ -4,7 +4,7 @@ These are some extra steps to optimize your host and QEMU configuration to get t
 
 Allow the kernel to isolate specific CPU cores so these can be dedicated to the guest, using the `isolcpus` flag. We'll also isolate these from kernel timer ticks by setting `nohz_full` and remove them as candidates for RCU callbacks by specifying `rcu_nocbs`. This way only core 0 is preserved for the host and housekeeping. We'll also set `transparent_hugepage` to turn off transparent huge pages allowing for faster memory access for the VM.
 
-You can use `lscpu --extended` to learn about your CPU architecture. In my case I am using a i7 7700 which has 4 cores and runs 2 threads on each core, making for a total of 8 CPUs.
+You can use `lscpu --extended` to learn about your CPU architecture. In my case I am using a i7 7700 which has 4 cores and runs 2 threads on each core, making for a total of 8 CPUs. The CPUs on core 0 are CPU 0 and CPU 4.
 ```shell
 CPU NODE SOCKET CORE L1d:L1i:L2:L3 ONLINE    MAXMHZ   MINMHZ
   0    0      0    0 0:0:0:0          yes 4200.0000 800.0000
@@ -23,7 +23,7 @@ sudo nano /etc/default/grub
 ```
 I'd suggest to add these flags right after the `iommu` flag.
 ```text
-GRUB_CMDLINE_LINUX_DEFAULT="quiet intel_iommu=on iommu=pt isolcpus=2-7 nohz_full=2-7 rcu_nocbs=2-7 apparmo r=1 security=apparmor udev.log_priority=3"
+GRUB_CMDLINE_LINUX_DEFAULT="quiet intel_iommu=on iommu=pt isolcpus=1-3,5-7 nohz_full=1-3,5-7 rcu_nocbs=1-3,5-7 apparmo r=1 security=apparmor udev.log_priority=3"
 ```
 To persist these changes, rebuild the boot loader and reboot the system.
 ```shell
