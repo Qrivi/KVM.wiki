@@ -8,6 +8,7 @@
 - [Isolating PCI devices](/Qrivi/KVM/wiki/Isolating-PCI-devices)
 - [Setting up a network bridge](/Qrivi/KVM/wiki/Setting-up-a-network-bridge)
 - [Performance tuning](/Qrivi/KVM/wiki/Performance-tuning)
+- [Installing virtualization tools](/Qrivi/KVM/wiki/Installing-virtualization-tools)
 
 [Guest OS: macOS Catalina](/Qrivi/KVM/wiki/guest-os:-macos-catalina)
 

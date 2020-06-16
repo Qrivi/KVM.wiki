@@ -32,13 +32,4 @@ To persist these changes, regenerate the `initramfs` while passing it the kernel
 sudo mkinitcpio -p linux56
 reboot
 ```
-Once rebooted, it's install software time!
-```shell
-sudo pacman -Sy qemu libvirt ovmf virt-manager ebtables iptables dnsmasq
-
-sudo systemctl enable libvirtd.service virtlogd.socket
-sudo systemctl start libvirtd.service virtlogd.socket
-
-sudo virsh net-start default
-sudo virsh net-autostart default
-```
+Done!
