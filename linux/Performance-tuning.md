@@ -37,7 +37,7 @@ Manjaro comes with the `cpupower` utility that can elsewise be installed with `s
 ```shell
 sudo cpupower frequency-set -g perfomance
 ```
-To get detailed current info about your CPU frequency you can use the `cpupower frequency-info` command. The output should be something as follows:
+To get detailed current info about your CPU frequency, use the `cpupower frequency-info` command. The output should be something as follows:
 ```text
 analyzing CPU 0:
   driver: intel_pstate
@@ -58,11 +58,11 @@ analyzing CPU 0:
 
 # Enabling SSH server
 
-SSH is ideal to quickly make small changes to the host when it is currently "not visible" (e.g. when host and guest are sharing a monitor and the guest is currently using it). For the guest to be on the same network as the host, you will need to [set up a network bridge](/Qrivi/KVM/wiki/Setting-up-a-network-bridge) and pass it as a NIC to the guest.
+SSH is ideal to quickly make small changes to the host when it is currently "not visible" (e.g. when host and guest are sharing a monitor and the guest is currently using it). Note that for the guest to be on the same network as the host, you will need to [set up a network bridge](/Qrivi/KVM/wiki/Setting-up-a-network-bridge) and pass it as a NIC to the guest.
 
 On a fresh Manjaro install, OpenSSH should be installed by default, but we will need to enable and start it.
 ```shell
 sudo systemctl enable sshd.service
 sudo systemctl start sshd.service
 ```
-> Because `libvirt` required us to install a firewall backend, SSH connections will by default be blocked. Don't forget to whitelist the ports required — in this case 22 (TCP).
+> Because `libvirt` required us to install a firewall backend, incoming SSH connections will by default be blocked. Don't forget to whitelist the ports required — in this case 22 (TCP).
