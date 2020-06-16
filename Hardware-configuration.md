@@ -12,7 +12,14 @@ My current build ~~to flex~~ as a reference, as some of the configuration is spe
 | Storage     | 1x WD Blue 1TB (SATA SSD)<br>1x WD Blue 1TB (SATA HDD)<br>1x Crucial MX300 275GB (SATA SSD)<br>1x Kingston A400 240GB (SATA SSD) |
 | Peripherals | 1x OULLX USB 3.0 KVM Switch<br>1x Logitech B910 HD USB Webcam & Microphone<br>1x cheap USB mouse<br>1x cheap USB keyboard        |
 
+# Setup
+
+- I am using the i7's iGPU to get display output on the host, whereas the RX 570 is passed through to a macOS KVM (natively supported AMD card) and the RTX 2070 to a Windows KVM.
+- The Broadcom card offers Wi-Fi over PCIe and Bluetooth over USB 2.0. I am passing through both modules to macOS in order to gain every continuity feature (handoff, unlock with Apple Watch, ...) on macOS.
+- The 1 TB SSD is my Manjaro installation disk on which I keep 100 GB expandable disk images onto which the guest systems are installed, so they are easily _snapshottable_. I am passing through 1 NTFS formatted SSD to the Windows KVM and the other APFS formatted one to the macOS KVM for near-native speeds, whereas the 1 TB HDD is mounted as a virtual network drive in both KVMs. This allows it to be formatted as Ext4 so host Linux, and guest Windows and guest macOS can all read from and write to the disk.
+- The KVM switch is a nice way to switch USB peripherals from one OS to the other: way cleaner than having multiple mice and keyboard attached, and will always work compared to software solutions.
+
 # Important Notes
 
-- You will need a CPU that supports virtualization and have VT-d and VT-x (Intel) or AMD-V (AMD) enabled in the BIOS.
-- If you plan on passing through your only GPU, you will need a CPU with integrated graphics enabled in the BIOS.
+- You will need a CPU and motherboard that support virtualization and have VT-d and VT-x (Intel) or AMD-V (AMD) enabled in the BIOS.
+- Though a CPU with integrated graphics can be used as an iGPU for the host, it cannot be passed through to guest VMs. Make sure integrated graphics are enabled in the BIOS as often these are disabled when the latter detects a GPU.
