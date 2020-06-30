@@ -60,7 +60,7 @@ sudo -s
 modprobe tun
 echo "tun" > /etc/modules-load.d/tun.conf
 ```
-To have the bridge behave properly when QEMU starts a guest VM, we need to create a `qemu-ifup` and `qemu-ifdown` script in `/etc`. We'll copy them from [the scripts folder](https://github.com/Qrivi/KVM/tree/master/macOS). For these scripts to work, we need to fix their owner, group and permissions.
+To have the bridge behave properly when QEMU starts a guest VM, we need to create a `qemu-ifup` and `qemu-ifdown` script in `/etc`. We'll copy them from [the scripts folder](https://github.com/Qrivi/KVM/wiki/tree/master/scripts). For these scripts to work, we need to fix their owner, group and permissions.
 ```shell
 sudo cp ~/KVM/scripts/qemu-ifup /etc
 sudo chown root:kvm /etc/qemu-ifup
