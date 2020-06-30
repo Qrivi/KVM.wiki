@@ -2,7 +2,7 @@ First, edit the GRUB boot loader configuration to enable the I/O memory manageme
 ```shell
 sudo nano /etc/default/grub
 ```
-Depending on the CPU architecture, add the `intel_iommu` or `amd_iommu` flag to `GRUB_CMDLINE_LINUX_DEFAULT` and set it to `on`. Also add the general `iommu` flag and set this one to `pt` — this will prevent Linux from touching devices which cannot be passed through. Leave the existing flags be.
+Depending on the CPU architecture, add the `intel_iommu` or `amd_iommu` parameter to `GRUB_CMDLINE_LINUX_DEFAULT` and set it to `on`. Also add the general `iommu` parameter and set this one to `pt` — this will prevent Linux from touching devices which cannot be passed through. Leave every other parameter as is.
 ```text
 GRUB_CMDLINE_LINUX_DEFAULT="quiet intel_iommu=on iommu=pt apparmo r=1 security=apparmor udev.log_priority=3"
 ```
