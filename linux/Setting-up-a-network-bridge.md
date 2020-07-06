@@ -76,8 +76,7 @@ sudo EDITOR=nano visudo
 ```
 Append the following to the sudoers file:
 ```
-Cmnd_Alias  QEMU=/usr/bin/ip,/usr/bin/modprobe,/usr/bin/brctl
-%kvm        ALL=NOPASSWD: QEMU
+%kvm       ALL=NOPASSWD: /usr/bin/ip,/usr/bin/modprobe,/usr/bin/brctl
 ```
 To avoid performance hickups or security conflicts, it is recommended to disable the firewall on the bridge in its configuration file. If this configuration file does not exist yet, create it.
 ```shell
